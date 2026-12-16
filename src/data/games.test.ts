@@ -3,26 +3,24 @@ import { GAMES, UPCOMING_GAME_TEASER } from './games';
 
 describe('games catalog configuration', () => {
   it('contains the core toddler games with exact target URLs', () => {
-    expect(GAMES).toHaveLength(3);
+    expect(GAMES).toHaveLength(6);
 
-    const dinoGame = GAMES.find((g) => g.id === 'dino-truck-match');
-    const booGame = GAMES.find((g) => g.id === 'flip-boo');
-    const metroGame = GAMES.find((g) => g.id === 'little-metro-driver');
+    const expectedEntries = [
+      { id: 'dino-truck-match', url: 'https://dino.kvlab.cn/', badge: '动脑消消乐' },
+      { id: 'flip-boo', url: 'https://boo.kvlab.cn/', badge: '英文点一点' },
+      { id: 'little-metro-driver', url: 'https://metro.kvlab.cn/', badge: '3D 开地铁' },
+      { id: 'block-puzzle', url: 'https://puzzle.kvlab.cn/', badge: '形状拼一拼' },
+      { id: 'rainbow-draw', url: 'https://draw.kvlab.cn/', badge: '魔法涂鸦' },
+      { id: 'music-tap', url: 'https://music.kvlab.cn/', badge: '节奏启蒙' },
+    ];
 
-    expect(dinoGame).toBeDefined();
-    expect(dinoGame?.url).toBe('https://dino.kvlab.cn/');
-    expect(dinoGame?.badge).toBe('动脑消消乐');
-    expect(dinoGame?.ctaLabel).toBe('开始玩！');
-
-    expect(booGame).toBeDefined();
-    expect(booGame?.url).toBe('https://boo.kvlab.cn/');
-    expect(booGame?.badge).toBe('英文点一点');
-    expect(booGame?.ctaLabel).toBe('开始玩！');
-
-    expect(metroGame).toBeDefined();
-    expect(metroGame?.url).toBe('https://metro.kvlab.cn/');
-    expect(metroGame?.badge).toBe('3D 开地铁');
-    expect(metroGame?.ctaLabel).toBe('开始玩！');
+    for (const expected of expectedEntries) {
+      const game = GAMES.find((g) => g.id === expected.id);
+      expect(game).toBeDefined();
+      expect(game?.url).toBe(expected.url);
+      expect(game?.badge).toBe(expected.badge);
+      expect(game?.ctaLabel).toBe('开始玩！');
+    }
   });
 
   it('has unique IDs, valid HTTPS URLs, and non-empty labels', () => {

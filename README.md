@@ -8,8 +8,12 @@
 
 - **恐龙与工程车 · 叠层三消** — `https://dino.kvlab.cn/`
 - **Flip-Boo · 英语快乐学** — `https://boo.kvlab.cn/`
+- **开地铁啦！· 广州深圳小小司机** — `https://metro.kvlab.cn/`
+- **积木拼图 · 宝宝形状乐园** — `https://puzzle.kvlab.cn/`
+- **彩色画板 · 宝宝魔法涂鸦** — `https://draw.kvlab.cn/`
+- **音乐敲敲乐 · 宝宝小小演奏家** — `https://music.kvlab.cn/`
 
-如需新增第 3、第 4 款游戏，只需编辑 `src/data/games.ts`。
+如需新增更多游戏，只需编辑 `src/data/games.ts` 与 `src/components/GameIllustrations.tsx`。
 
 ## 本地开发
 

@@ -392,12 +392,251 @@ export function MetroDriverIllustration() {
   );
 }
 
+export function BlockPuzzleIllustration() {
+  return (
+    <svg
+      viewBox="0 0 360 210"
+      className="h-full w-full select-none"
+      role="img"
+      aria-label="积木拼图插画"
+    >
+      <defs>
+        <linearGradient id="puzzleSceneSky" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stopColor="#ede9fe" />
+          <stop offset="55%" stopColor="#f5f3ff" />
+          <stop offset="100%" stopColor="#fef3c7" />
+        </linearGradient>
+      </defs>
+
+      <rect width="360" height="210" rx="26" fill="url(#puzzleSceneSky)" />
+
+      {/* Warm wooden play mat */}
+      <path d="M 0 162 Q 180 148 360 162 L 360 210 L 0 210 Z" fill="#fde68a" />
+      <path d="M 0 176 Q 180 166 360 176 L 360 210 L 0 210 Z" fill="#fcd34d" />
+
+      {/* Sparkles */}
+      <polygon
+        points="48,36 51,43 58,44 52,49 54,56 48,52 42,56 44,49 38,44 45,43"
+        fill="#fbbf24"
+      />
+      <polygon
+        points="314,44 316,49 322,50 317,54 319,60 314,56 309,60 311,54 306,50 312,49"
+        fill="#a78bfa"
+      />
+
+      {/* Wooden Rocket Puzzle on the left */}
+      <g transform="translate(64 34)">
+        {/* Nose cone triangle */}
+        <polygon points="48,4 78,44 18,44" fill="#fb7185" stroke="#e11d48" strokeWidth="2.5" strokeLinejoin="round" />
+        {/* Rocket body */}
+        <rect x="20" y="46" width="56" height="58" rx="8" fill="#38bdf8" stroke="#0284c7" strokeWidth="2.5" />
+        {/* Porthole circle */}
+        <circle cx="48" cy="74" r="15" fill="#fef08a" stroke="#eab308" strokeWidth="2.5" />
+        <circle cx="44" cy="70" r="3" fill="#ffffff" opacity="0.85" />
+        {/* Side fins */}
+        <polygon points="18,74 4,104 18,104" fill="#fb923c" stroke="#ea580c" strokeWidth="2" strokeLinejoin="round" />
+        <polygon points="78,74 92,104 78,104" fill="#fb923c" stroke="#ea580c" strokeWidth="2" strokeLinejoin="round" />
+        {/* Exhaust flame */}
+        <path d="M 34 106 Q 48 134 62 106 Z" fill="#facc15" />
+      </g>
+
+      {/* Stacked Castle / Train Blocks on the right */}
+      <g transform="translate(192 52)">
+        {/* Dashed target slot hint */}
+        <rect
+          x="52"
+          y="-10"
+          width="42"
+          height="42"
+          rx="10"
+          fill="#ffffff"
+          fillOpacity="0.65"
+          stroke="#8b5cf6"
+          strokeWidth="2.5"
+          strokeDasharray="6 4"
+        />
+        <text x="73" y="17" textAnchor="middle" fontSize="18" fontWeight="900" fill="#7c3aed">
+          ?
+        </text>
+
+        {/* Bottom green rectangle block */}
+        <rect x="6" y="74" width="110" height="36" rx="10" fill="#4ade80" stroke="#16a34a" strokeWidth="2.5" />
+        <circle cx="28" cy="92" r="5" fill="#bbf7d0" />
+        <circle cx="61" cy="92" r="5" fill="#bbf7d0" />
+        <circle cx="94" cy="92" r="5" fill="#bbf7d0" />
+
+        {/* Middle purple square block */}
+        <rect x="12" y="34" width="44" height="38" rx="9" fill="#a78bfa" stroke="#7c3aed" strokeWidth="2.5" />
+        {/* Floating matching orange diamond block */}
+        <g transform="translate(76 28) rotate(12)">
+          <rect x="0" y="0" width="38" height="38" rx="9" fill="#fbbf24" stroke="#d97706" strokeWidth="2.5" />
+          <circle cx="19" cy="19" r="7" fill="#fef3c7" />
+        </g>
+
+        {/* Top red triangle roof */}
+        <polygon points="34,4 58,32 10,32" fill="#f472b6" stroke="#db2777" strokeWidth="2.5" strokeLinejoin="round" />
+      </g>
+    </svg>
+  );
+}
+
+export function RainbowDrawIllustration() {
+  return (
+    <svg
+      viewBox="0 0 360 210"
+      className="h-full w-full select-none"
+      role="img"
+      aria-label="彩色画板插画"
+    >
+      <defs>
+        <linearGradient id="drawSceneSky" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stopColor="#ffe4e6" />
+          <stop offset="55%" stopColor="#fff1f2" />
+          <stop offset="100%" stopColor="#fef9c3" />
+        </linearGradient>
+        <linearGradient id="rainbowStroke" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stopColor="#fb7185" />
+          <stop offset="25%" stopColor="#fbbf24" />
+          <stop offset="50%" stopColor="#4ade80" />
+          <stop offset="75%" stopColor="#38bdf8" />
+          <stop offset="100%" stopColor="#a855f7" />
+        </linearGradient>
+      </defs>
+
+      <rect width="360" height="210" rx="26" fill="url(#drawSceneSky)" />
+
+      {/* Sketchpad canvas board */}
+      <g transform="translate(38 22)">
+        <rect x="6" y="8" width="246" height="158" rx="18" fill="#fda4af" opacity="0.4" />
+        <rect x="0" y="0" width="246" height="158" rx="18" fill="#fffdf7" stroke="#fb7185" strokeWidth="3.5" />
+        {/* Rainbow brush stroke */}
+        <path
+          d="M 24 108 Q 76 34 134 86 T 218 54"
+          fill="none"
+          stroke="url(#rainbowStroke)"
+          strokeWidth="14"
+          strokeLinecap="round"
+        />
+        {/* Cute doodle sun & heart */}
+        <circle cx="52" cy="46" r="14" fill="#fde047" stroke="#f59e0b" strokeWidth="2.5" />
+        <polygon
+          points="178,108 182,118 192,119 184,126 186,136 178,130 170,136 172,126 164,119 174,118"
+          fill="#fb7185"
+        />
+        <circle cx="96" cy="124" r="10" fill="#38bdf8" opacity="0.85" />
+      </g>
+
+      {/* Painter's palette & brush on the right */}
+      <g transform="translate(228 84)">
+        <ellipse cx="54" cy="54" rx="50" ry="38" fill="#fef3c7" stroke="#f59e0b" strokeWidth="3" />
+        <circle cx="30" cy="46" r="9" fill="#fb7185" />
+        <circle cx="48" cy="30" r="9" fill="#fbbf24" />
+        <circle cx="72" cy="34" r="9" fill="#4ade80" />
+        <circle cx="82" cy="56" r="9" fill="#38bdf8" />
+        <circle cx="64" cy="74" r="9" fill="#a855f7" />
+        <circle cx="34" cy="68" r="7" fill="#fffdf7" stroke="#f59e0b" strokeWidth="2" />
+      </g>
+
+      {/* Tilted Magic Paintbrush */}
+      <g transform="translate(274 16) rotate(24)">
+        <rect x="10" y="26" width="14" height="74" rx="7" fill="#f43f5e" stroke="#be123c" strokeWidth="2" />
+        <rect x="9" y="18" width="16" height="12" rx="3" fill="#e2e8f0" stroke="#64748b" strokeWidth="1.5" />
+        <path d="M 8 18 Q 17 -6 26 18 Z" fill="#fbbf24" stroke="#d97706" strokeWidth="2" />
+      </g>
+    </svg>
+  );
+}
+
+export function MusicTapIllustration() {
+  return (
+    <svg
+      viewBox="0 0 360 210"
+      className="h-full w-full select-none"
+      role="img"
+      aria-label="音乐敲敲乐插画"
+    >
+      <defs>
+        <linearGradient id="musicSceneSky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="#cffafe" />
+          <stop offset="60%" stopColor="#e0f2fe" />
+          <stop offset="100%" stopColor="#fef9c3" />
+        </linearGradient>
+      </defs>
+
+      <rect width="360" height="210" rx="26" fill="url(#musicSceneSky)" />
+
+      {/* Floating musical notes & stars */}
+      <g fill="#0284c7">
+        <circle cx="64" cy="48" r="7" />
+        <rect x="69" y="22" width="4" height="26" rx="2" />
+        <path d="M 69 22 L 86 18 L 86 26 L 69 30 Z" />
+      </g>
+      <g fill="#f43f5e">
+        <circle cx="282" cy="44" r="7" />
+        <rect x="287" y="18" width="4" height="26" rx="2" />
+        <circle cx="304" cy="40" r="7" />
+        <rect x="309" y="14" width="4" height="26" rx="2" />
+        <path d="M 287 18 L 313 13 L 313 21 L 287 26 Z" />
+      </g>
+      <polygon
+        points="178,18 181,26 190,27 183,32 185,41 178,36 171,41 173,32 166,27 175,26"
+        fill="#fbbf24"
+      />
+
+      {/* Wooden Xylophone Base Rails */}
+      <rect x="34" y="132" width="292" height="12" rx="6" fill="#d97706" />
+      <rect x="46" y="76" width="268" height="10" rx="5" fill="#b45309" opacity="0.65" />
+
+      {/* Rainbow Xylophone Bars */}
+      <g strokeWidth="2.5">
+        <rect x="40" y="60" width="32" height="114" rx="12" fill="#fb7185" stroke="#e11d48" />
+        <rect x="78" y="66" width="32" height="104" rx="12" fill="#fb923c" stroke="#ea580c" />
+        <rect x="116" y="72" width="32" height="94" rx="12" fill="#facc15" stroke="#ca8a04" />
+        <rect x="154" y="78" width="32" height="84" rx="12" fill="#4ade80" stroke="#16a34a" />
+        <rect x="192" y="84" width="32" height="74" rx="12" fill="#38bdf8" stroke="#0284c7" />
+        <rect x="230" y="90" width="32" height="64" rx="12" fill="#818cf8" stroke="#4f46e5" />
+        <rect x="268" y="96" width="32" height="54" rx="12" fill="#e879f9" stroke="#c026d3" />
+      </g>
+
+      {/* Cute white rivet dots on xylophone bars */}
+      <g fill="#ffffff" opacity="0.85">
+        <circle cx="56" cy="74" r="3.5" />
+        <circle cx="94" cy="80" r="3.5" />
+        <circle cx="132" cy="86" r="3.5" />
+        <circle cx="170" cy="92" r="3.5" />
+        <circle cx="208" cy="98" r="3.5" />
+        <circle cx="246" cy="104" r="3.5" />
+        <circle cx="284" cy="110" r="3.5" />
+      </g>
+
+      {/* Wooden Drum & Mallet accent at bottom right */}
+      <g transform="translate(274 128)">
+        <ellipse cx="30" cy="36" rx="28" ry="18" fill="#fbbf24" stroke="#d97706" strokeWidth="2.5" />
+        <ellipse cx="30" cy="24" rx="28" ry="11" fill="#fffbeb" stroke="#f59e0b" strokeWidth="2.5" />
+      </g>
+      <g transform="translate(120 124) rotate(-25)">
+        <rect x="0" y="12" width="66" height="8" rx="4" fill="#fde68a" stroke="#d97706" strokeWidth="2" />
+        <circle cx="68" cy="16" r="11" fill="#f43f5e" stroke="#be123c" strokeWidth="2" />
+      </g>
+    </svg>
+  );
+}
+
 export function GameIllustration({ id }: { id: GameIllustrationId }) {
   if (id === 'dino-truck') {
     return <DinoTruckIllustration />;
   }
   if (id === 'metro-driver') {
     return <MetroDriverIllustration />;
+  }
+  if (id === 'block-puzzle') {
+    return <BlockPuzzleIllustration />;
+  }
+  if (id === 'rainbow-draw') {
+    return <RainbowDrawIllustration />;
+  }
+  if (id === 'music-tap') {
+    return <MusicTapIllustration />;
   }
   return <FlipBooIllustration />;
 }

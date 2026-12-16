@@ -1,6 +1,12 @@
-export type GameIllustrationId = 'dino-truck' | 'flip-boo' | 'metro-driver';
+export type GameIllustrationId =
+  | 'dino-truck'
+  | 'flip-boo'
+  | 'metro-driver'
+  | 'block-puzzle'
+  | 'rainbow-draw'
+  | 'music-tap';
 
-export type GameThemeId = 'amber' | 'sky' | 'emerald';
+export type GameThemeId = 'amber' | 'sky' | 'emerald' | 'violet' | 'rose' | 'cyan';
 
 export interface GameConfig {
   id: string;
@@ -56,10 +62,49 @@ export const GAMES: readonly GameConfig[] = [
     theme: 'emerald',
     accentTags: ['35条线路', '粤普英报站', '3D 驾驶'],
   },
+  {
+    id: 'block-puzzle',
+    title: '积木拼图',
+    subtitle: '宝宝形状乐园',
+    description: '拖一拖彩色木头积木，拼出小火箭、小恐龙和消防车，还能自由搭积木！',
+    badge: '形状拼一拼',
+    badgeIcon: '🧩',
+    ctaLabel: '开始玩！',
+    url: 'https://puzzle.kvlab.cn/',
+    illustration: 'block-puzzle',
+    theme: 'violet',
+    accentTags: ['8大主题拼图', '自由搭积木', '语音读形状'],
+  },
+  {
+    id: 'rainbow-draw',
+    title: '彩色画板',
+    subtitle: '宝宝魔法涂鸦',
+    description: '彩虹魔力画笔、恐龙贴纸印章，还有线稿填色底图，随便涂都好看！',
+    badge: '魔法涂鸦',
+    badgeIcon: '🎨',
+    ctaLabel: '开始玩！',
+    url: 'https://draw.kvlab.cn/',
+    illustration: 'rainbow-draw',
+    theme: 'rose',
+    accentTags: ['彩虹画笔', '趣味印章', '线稿填色'],
+  },
+  {
+    id: 'music-tap',
+    title: '音乐敲敲乐',
+    subtitle: '宝宝小小演奏家',
+    description: '敲响彩虹木琴、恐龙架子鼓和动物合唱团，还能跟着星星弹奏儿歌！',
+    badge: '节奏启蒙',
+    badgeIcon: '🎵',
+    ctaLabel: '开始玩！',
+    url: 'https://music.kvlab.cn/',
+    illustration: 'music-tap',
+    theme: 'cyan',
+    accentTags: ['彩虹木琴', '架子鼓', '星星跟弹'],
+  },
 ] as const;
 
 export const UPCOMING_GAME_TEASER = {
   title: '更多惊喜小游戏正在路上…',
-  subtitle: '积木拼图、彩色画板和音乐敲敲乐正在悄悄准备中',
-  badge: '敬请期待',
+  subtitle: '6 大主题乐园已全部开放，更多新奇玩法正在悄悄准备中',
+  badge: '持续上新',
 } as const;

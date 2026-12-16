@@ -32,6 +32,27 @@ const THEME_STYLES: Record<GameThemeId, ThemeTokens> = {
     cta: 'bg-gradient-to-r from-emerald-400 via-teal-500 to-emerald-500 border-b-4 border-teal-700 text-white shadow-emerald-200 group-hover:brightness-105',
     ring: 'focus-visible:ring-emerald-400',
   },
+  violet: {
+    card: 'border-violet-300 border-b-violet-400 bg-gradient-to-b from-violet-50/95 via-white/95 to-purple-50/95 hover:border-violet-400',
+    badge: 'bg-gradient-to-r from-violet-400 to-purple-500 text-white shadow-violet-200',
+    tag: 'bg-violet-100/90 text-violet-800 border border-violet-200',
+    cta: 'bg-gradient-to-r from-violet-400 via-purple-500 to-fuchsia-500 border-b-4 border-purple-700 text-white shadow-violet-200 group-hover:brightness-105',
+    ring: 'focus-visible:ring-violet-400',
+  },
+  rose: {
+    card: 'border-rose-300 border-b-rose-400 bg-gradient-to-b from-rose-50/95 via-white/95 to-pink-50/95 hover:border-rose-400',
+    badge: 'bg-gradient-to-r from-rose-400 to-pink-500 text-white shadow-rose-200',
+    tag: 'bg-rose-100/90 text-rose-800 border border-rose-200',
+    cta: 'bg-gradient-to-r from-rose-400 via-pink-500 to-orange-400 border-b-4 border-rose-700 text-white shadow-rose-200 group-hover:brightness-105',
+    ring: 'focus-visible:ring-rose-400',
+  },
+  cyan: {
+    card: 'border-cyan-300 border-b-cyan-400 bg-gradient-to-b from-cyan-50/95 via-white/95 to-sky-50/95 hover:border-cyan-400',
+    badge: 'bg-gradient-to-r from-cyan-400 to-sky-500 text-white shadow-cyan-200',
+    tag: 'bg-cyan-100/90 text-cyan-800 border border-cyan-200',
+    cta: 'bg-gradient-to-r from-cyan-400 via-sky-500 to-blue-500 border-b-4 border-cyan-700 text-white shadow-cyan-200 group-hover:brightness-105',
+    ring: 'focus-visible:ring-cyan-400',
+  },
 };
 
 interface GameCardProps {
