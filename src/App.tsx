@@ -73,7 +73,7 @@ export function App() {
       <PlaygroundBackdrop cloudHopId={cloudHopId} onCloudTap={handleCloudTap} />
 
       {/* Top utility bar */}
-      <header className="relative z-20 mx-auto flex w-full max-w-5xl items-center justify-between gap-3">
+      <header className="relative z-20 mx-auto flex w-full max-w-6xl items-center justify-between gap-3">
         <div className="inline-flex items-center gap-2 rounded-full border-2 border-white/80 bg-white/75 px-3.5 py-1.5 text-sm font-extrabold text-sky-700 shadow-sm backdrop-blur-sm">
           <Sparkles className="h-4 w-4 text-amber-500" aria-hidden="true" />
           <span>KVLab 绘本乐园</span>
@@ -105,7 +105,7 @@ export function App() {
       </header>
 
       {/* Main playground content */}
-      <main className="relative z-20 mx-auto my-auto flex w-full max-w-5xl flex-col items-center py-4 sm:py-6">
+      <main className="relative z-20 mx-auto my-auto flex w-full max-w-6xl flex-col items-center py-4 sm:py-6">
         {/* Welcome Hero with interactive Sun */}
         <section className="mb-6 flex flex-col items-center text-center sm:mb-8">
           <div className="flex flex-col items-center gap-2 sm:flex-row sm:gap-5">
@@ -121,10 +121,10 @@ export function App() {
           </div>
         </section>
 
-        {/* Primary 2-game hero grid */}
+        {/* Primary game hero grid */}
         <section
           aria-label="游乐场游戏入口"
-          className="grid w-full grid-cols-1 gap-5 md:grid-cols-2 md:gap-7"
+          className="grid w-full grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3 lg:gap-6"
         >
           {GAMES.map((game, index) => (
             <GameCard
@@ -167,7 +167,7 @@ export function App() {
       </main>
 
       {/* Minimal footer with footprint easter egg & open-tab mode toggle */}
-      <footer className="relative z-20 mx-auto flex w-full max-w-5xl flex-wrap items-center justify-between gap-3 pt-2">
+      <footer className="relative z-20 mx-auto flex w-full max-w-6xl flex-wrap items-center justify-between gap-3 pt-2">
         <button
           type="button"
           onClick={handleFootprintTap}

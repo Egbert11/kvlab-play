@@ -2,11 +2,12 @@ import { describe, expect, it } from 'vitest';
 import { GAMES, UPCOMING_GAME_TEASER } from './games';
 
 describe('games catalog configuration', () => {
-  it('contains the two core toddler games with exact target URLs', () => {
-    expect(GAMES).toHaveLength(2);
+  it('contains the core toddler games with exact target URLs', () => {
+    expect(GAMES).toHaveLength(3);
 
     const dinoGame = GAMES.find((g) => g.id === 'dino-truck-match');
     const booGame = GAMES.find((g) => g.id === 'flip-boo');
+    const metroGame = GAMES.find((g) => g.id === 'little-metro-driver');
 
     expect(dinoGame).toBeDefined();
     expect(dinoGame?.url).toBe('https://dino.kvlab.cn/');
@@ -17,6 +18,11 @@ describe('games catalog configuration', () => {
     expect(booGame?.url).toBe('https://boo.kvlab.cn/');
     expect(booGame?.badge).toBe('英文点一点');
     expect(booGame?.ctaLabel).toBe('开始玩！');
+
+    expect(metroGame).toBeDefined();
+    expect(metroGame?.url).toBe('https://metro.kvlab.cn/');
+    expect(metroGame?.badge).toBe('3D 开地铁');
+    expect(metroGame?.ctaLabel).toBe('开始玩！');
   });
 
   it('has unique IDs, valid HTTPS URLs, and non-empty labels', () => {

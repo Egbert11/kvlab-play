@@ -240,9 +240,164 @@ export function FlipBooIllustration() {
   );
 }
 
+export function MetroDriverIllustration() {
+  return (
+    <svg
+      viewBox="0 0 360 210"
+      className="h-full w-full select-none"
+      role="img"
+      aria-label="开地铁啦！广州深圳小小司机插画"
+    >
+      <defs>
+        <linearGradient id="metroSceneSky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="#d1fae5" />
+          <stop offset="55%" stopColor="#e0f2fe" />
+          <stop offset="100%" stopColor="#fef9c3" />
+        </linearGradient>
+        <linearGradient id="metroBody" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stopColor="#10b981" />
+          <stop offset="55%" stopColor="#14b8a6" />
+          <stop offset="100%" stopColor="#0d9488" />
+        </linearGradient>
+        <linearGradient id="metroRoof" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="#ffffff" />
+          <stop offset="100%" stopColor="#e2e8f0" />
+        </linearGradient>
+      </defs>
+
+      {/* Rounded canvas */}
+      <rect width="360" height="210" rx="26" fill="url(#metroSceneSky)" />
+
+      {/* City skyline silhouettes */}
+      <g fill="#a7f3d0" opacity="0.75">
+        <rect x="26" y="76" width="24" height="72" rx="4" />
+        <rect x="54" y="56" width="28" height="92" rx="4" />
+        <rect x="86" y="88" width="20" height="60" rx="4" />
+        {/* Canton Tower inspired silhouette */}
+        <path d="M 278 148 L 288 32 L 294 32 L 304 148 Z" fill="#99f6e4" />
+        <ellipse cx="291" cy="68" rx="11" ry="4" fill="#5eead4" />
+        <rect x="310" y="64" width="26" height="84" rx="4" />
+      </g>
+
+      {/* Fluffy clouds */}
+      <g fill="#ffffff" opacity="0.88">
+        <circle cx="62" cy="38" r="11" />
+        <circle cx="77" cy="35" r="14" />
+        <circle cx="93" cy="39" r="10" />
+        <circle cx="222" cy="34" r="10" />
+        <circle cx="236" cy="31" r="13" />
+        <circle cx="250" cy="35" r="9" />
+      </g>
+
+      {/* Floating collectible stars */}
+      <polygon
+        points="146,24 149,32 158,33 151,38 153,47 146,42 139,47 141,38 134,33 143,32"
+        fill="#fbbf24"
+        stroke="#f59e0b"
+        strokeWidth="1.5"
+      />
+      <polygon
+        points="184,36 186,42 192,43 187,47 189,53 184,49 179,53 181,47 176,43 182,42"
+        fill="#fde047"
+        stroke="#f59e0b"
+        strokeWidth="1.2"
+      />
+
+      {/* Station sign */}
+      <g transform="translate(24 98)">
+        <rect x="14" y="28" width="6" height="36" rx="3" fill="#64748b" />
+        <rect width="38" height="28" rx="8" fill="#ffffff" stroke="#10b981" strokeWidth="2.5" />
+        <text x="19" y="19" textAnchor="middle" fontSize="13" fontWeight="900" fill="#047857">
+          1号
+        </text>
+      </g>
+
+      {/* Elevated metro track / viaduct */}
+      <path d="M 0 156 L 360 156 L 360 210 L 0 210 Z" fill="#cbd5e1" />
+      <rect x="0" y="150" width="360" height="10" fill="#94a3b8" />
+      <rect x="0" y="168" width="360" height="42" fill="#86efac" />
+      {/* Sleepers */}
+      <g fill="#64748b">
+        <rect x="18" y="152" width="14" height="5" rx="2" />
+        <rect x="58" y="152" width="14" height="5" rx="2" />
+        <rect x="98" y="152" width="14" height="5" rx="2" />
+        <rect x="138" y="152" width="14" height="5" rx="2" />
+        <rect x="178" y="152" width="14" height="5" rx="2" />
+        <rect x="218" y="152" width="14" height="5" rx="2" />
+        <rect x="258" y="152" width="14" height="5" rx="2" />
+        <rect x="298" y="152" width="14" height="5" rx="2" />
+        <rect x="338" y="152" width="14" height="5" rx="2" />
+      </g>
+
+      {/* Cute Metro Train */}
+      <g transform="translate(56 76)">
+        {/* Rear carriage */}
+        <rect x="0" y="14" width="96" height="56" rx="14" fill="url(#metroRoof)" stroke="#0d9488" strokeWidth="2.5" />
+        <rect x="2" y="42" width="92" height="14" fill="url(#metroBody)" />
+        <rect x="12" y="22" width="22" height="16" rx="5" fill="#bae6fd" stroke="#38bdf8" strokeWidth="1.5" />
+        <rect x="42" y="22" width="22" height="16" rx="5" fill="#bae6fd" stroke="#38bdf8" strokeWidth="1.5" />
+        <rect x="72" y="22" width="16" height="38" rx="4" fill="#e2e8f0" stroke="#94a3b8" strokeWidth="1.5" />
+
+        {/* Coupling */}
+        <rect x="93" y="46" width="12" height="14" rx="3" fill="#475569" />
+
+        {/* Front streamlined locomotive */}
+        <path
+          d="M 102 14 L 204 14 Q 246 14 254 52 Q 256 70 236 70 L 102 70 Z"
+          fill="url(#metroRoof)"
+          stroke="#0d9488"
+          strokeWidth="2.5"
+        />
+        {/* Signature yellow-emerald metro stripe */}
+        <path d="M 104 44 L 249 44 Q 253 54 248 58 L 104 58 Z" fill="url(#metroBody)" />
+        <rect x="104" y="40" width="141" height="4.5" rx="2" fill="#facc15" />
+
+        {/* Passenger windows */}
+        <rect x="112" y="21" width="24" height="16" rx="5" fill="#bae6fd" stroke="#38bdf8" strokeWidth="1.5" />
+        <rect x="142" y="21" width="24" height="16" rx="5" fill="#bae6fd" stroke="#38bdf8" strokeWidth="1.5" />
+
+        {/* Front windshield with cute smiling face */}
+        <path
+          d="M 176 20 L 214 20 Q 236 20 242 40 L 176 40 Z"
+          fill="#e0f2fe"
+          stroke="#0284c7"
+          strokeWidth="2"
+        />
+        <circle cx="198" cy="29" r="3" fill="#1e293b" />
+        <circle cx="216" cy="29" r="3" fill="#1e293b" />
+        <circle cx="199" cy="28" r="1" fill="#ffffff" />
+        <circle cx="217" cy="28" r="1" fill="#ffffff" />
+        <path d="M 203 34 Q 207 38 212 34" fill="none" stroke="#1e293b" strokeWidth="2" strokeLinecap="round" />
+
+        {/* Glowing headlight */}
+        <circle cx="244" cy="54" r="5" fill="#fde047" stroke="#f59e0b" strokeWidth="1.8" />
+
+        {/* Bogies / wheels */}
+        <g fill="#334155">
+          <circle cx="22" cy="72" r="7.5" />
+          <circle cx="48" cy="72" r="7.5" />
+          <circle cx="128" cy="72" r="7.5" />
+          <circle cx="156" cy="72" r="7.5" />
+          <circle cx="214" cy="72" r="7.5" />
+        </g>
+        <g fill="#cbd5e1">
+          <circle cx="22" cy="72" r="3" />
+          <circle cx="48" cy="72" r="3" />
+          <circle cx="128" cy="72" r="3" />
+          <circle cx="156" cy="72" r="3" />
+          <circle cx="214" cy="72" r="3" />
+        </g>
+      </g>
+    </svg>
+  );
+}
+
 export function GameIllustration({ id }: { id: GameIllustrationId }) {
   if (id === 'dino-truck') {
     return <DinoTruckIllustration />;
+  }
+  if (id === 'metro-driver') {
+    return <MetroDriverIllustration />;
   }
   return <FlipBooIllustration />;
 }

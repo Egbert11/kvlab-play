@@ -25,6 +25,13 @@ const THEME_STYLES: Record<GameThemeId, ThemeTokens> = {
     cta: 'bg-gradient-to-r from-sky-400 via-blue-500 to-indigo-500 border-b-4 border-blue-700 text-white shadow-sky-200 group-hover:brightness-105',
     ring: 'focus-visible:ring-sky-400',
   },
+  emerald: {
+    card: 'border-emerald-300 border-b-emerald-400 bg-gradient-to-b from-emerald-50/95 via-white/95 to-teal-50/95 hover:border-emerald-400',
+    badge: 'bg-gradient-to-r from-emerald-400 to-teal-500 text-white shadow-emerald-200',
+    tag: 'bg-emerald-100/90 text-emerald-800 border border-emerald-200',
+    cta: 'bg-gradient-to-r from-emerald-400 via-teal-500 to-emerald-500 border-b-4 border-teal-700 text-white shadow-emerald-200 group-hover:brightness-105',
+    ring: 'focus-visible:ring-emerald-400',
+  },
 };
 
 interface GameCardProps {

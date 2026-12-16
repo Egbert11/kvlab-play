@@ -1,6 +1,6 @@
-export type GameIllustrationId = 'dino-truck' | 'flip-boo';
+export type GameIllustrationId = 'dino-truck' | 'flip-boo' | 'metro-driver';
 
-export type GameThemeId = 'amber' | 'sky';
+export type GameThemeId = 'amber' | 'sky' | 'emerald';
 
 export interface GameConfig {
   id: string;
@@ -43,10 +43,23 @@ export const GAMES: readonly GameConfig[] = [
     theme: 'sky',
     accentTags: ['ABC', '萌动物', '双语发音'],
   },
+  {
+    id: 'little-metro-driver',
+    title: '开地铁啦！',
+    subtitle: '广州深圳小小司机',
+    description: '驾驶广深地铁炫酷列车，进站播报语音、收集星星和单词卡！',
+    badge: '3D 开地铁',
+    badgeIcon: '🚇',
+    ctaLabel: '开始玩！',
+    url: 'https://metro.kvlab.cn/',
+    illustration: 'metro-driver',
+    theme: 'emerald',
+    accentTags: ['35条线路', '粤普英报站', '3D 驾驶'],
+  },
 ] as const;
 
 export const UPCOMING_GAME_TEASER = {
   title: '更多惊喜小游戏正在路上…',
-  subtitle: '小火车、积木拼图和彩色画板正在悄悄准备中',
+  subtitle: '积木拼图、彩色画板和音乐敲敲乐正在悄悄准备中',
   badge: '敬请期待',
 } as const;
