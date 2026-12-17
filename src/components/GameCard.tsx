@@ -53,6 +53,13 @@ const THEME_STYLES: Record<GameThemeId, ThemeTokens> = {
     cta: 'bg-gradient-to-r from-cyan-400 via-sky-500 to-blue-500 border-b-4 border-cyan-700 text-white shadow-cyan-200 group-hover:brightness-105',
     ring: 'focus-visible:ring-cyan-400',
   },
+  lime: {
+    card: 'border-lime-300 border-b-lime-400 bg-gradient-to-b from-lime-50/95 via-white/95 to-yellow-50/95 hover:border-lime-400',
+    badge: 'bg-gradient-to-r from-lime-500 to-green-500 text-white shadow-lime-200',
+    tag: 'bg-lime-100/90 text-lime-800 border border-lime-200',
+    cta: 'bg-gradient-to-r from-lime-500 via-green-500 to-emerald-500 border-b-4 border-green-700 text-white shadow-lime-200 group-hover:brightness-105',
+    ring: 'focus-visible:ring-lime-400',
+  },
 };
 
 interface GameCardProps {

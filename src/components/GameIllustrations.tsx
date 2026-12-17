@@ -622,7 +622,177 @@ export function MusicTapIllustration() {
   );
 }
 
+export function PokerNumberIllustration() {
+  return (
+    <svg
+      viewBox="0 0 360 210"
+      className="h-full w-full select-none"
+      role="img"
+      aria-label="扑克牌数感乐园插画"
+    >
+      <defs>
+        <linearGradient id="pokerSceneSky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="#ecfccb" />
+          <stop offset="60%" stopColor="#fef9c3" />
+          <stop offset="100%" stopColor="#d9f99d" />
+        </linearGradient>
+        <linearGradient id="pokerFelt" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="#4ade80" />
+          <stop offset="100%" stopColor="#16a34a" />
+        </linearGradient>
+        <linearGradient id="pokerDinoGreen" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stopColor="#86efac" />
+          <stop offset="100%" stopColor="#22c55e" />
+        </linearGradient>
+      </defs>
+
+      <rect width="360" height="210" rx="26" fill="url(#pokerSceneSky)" />
+
+      {/* Soft clouds */}
+      <g fill="#ffffff" opacity="0.85">
+        <circle cx="70" cy="34" r="10" />
+        <circle cx="84" cy="30" r="13" />
+        <circle cx="99" cy="35" r="9" />
+        <circle cx="252" cy="26" r="9" />
+        <circle cx="265" cy="23" r="12" />
+        <circle cx="278" cy="27" r="8" />
+      </g>
+
+      {/* Green felt card table */}
+      <path d="M 0 150 Q 180 128 360 150 L 360 210 L 0 210 Z" fill="url(#pokerFelt)" />
+      <path
+        d="M 14 164 Q 180 146 346 164"
+        fill="none"
+        stroke="#bbf7d0"
+        strokeWidth="2.5"
+        strokeDasharray="7 6"
+        strokeLinecap="round"
+      />
+
+      {/* Fanned playing cards */}
+      <g transform="translate(180 168)">
+        {/* Left card: 7 of hearts */}
+        <g transform="rotate(-19)">
+          <rect x="-32" y="-104" width="64" height="90" rx="10" fill="#ffffff" stroke="#fb7185" strokeWidth="3" />
+          <text x="-24" y="-84" fontSize="17" fontWeight="900" fill="#e11d48">
+            7
+          </text>
+          <path
+            d="M 0 -42 C -20 -62 -14 -80 0 -68 C 14 -80 20 -62 0 -42 Z"
+            fill="#fb7185"
+            stroke="#e11d48"
+            strokeWidth="2"
+            strokeLinejoin="round"
+          />
+        </g>
+
+        {/* Right card: 10 of diamonds */}
+        <g transform="rotate(19)">
+          <rect x="-32" y="-104" width="64" height="90" rx="10" fill="#ffffff" stroke="#f59e0b" strokeWidth="3" />
+          <text x="-26" y="-84" fontSize="16" fontWeight="900" fill="#d97706">
+            10
+          </text>
+          <polygon
+            points="0,-80 14,-58 0,-36 -14,-58"
+            fill="#fbbf24"
+            stroke="#d97706"
+            strokeWidth="2"
+            strokeLinejoin="round"
+          />
+        </g>
+
+        {/* Center card: smiling Ace of spades */}
+        <g>
+          <rect x="-34" y="-112" width="68" height="96" rx="11" fill="#ffffff" stroke="#4ade80" strokeWidth="3.5" />
+          <text x="-26" y="-92" fontSize="18" fontWeight="900" fill="#15803d">
+            A
+          </text>
+          <path
+            d="M 0 -90 C -22 -72 -20 -56 -8 -56 C -4 -56 -1 -58 0 -61 C 1 -58 4 -56 8 -56 C 20 -56 22 -72 0 -90 Z"
+            fill="#22c55e"
+            stroke="#15803d"
+            strokeWidth="2"
+            strokeLinejoin="round"
+          />
+          <path d="M -4 -58 L -7 -44 L 7 -44 L 4 -58 Z" fill="#22c55e" stroke="#15803d" strokeWidth="2" strokeLinejoin="round" />
+          {/* Cute face */}
+          <circle cx="-9" cy="-34" r="3" fill="#1e293b" />
+          <circle cx="9" cy="-34" r="3" fill="#1e293b" />
+          <circle cx="-8" cy="-35" r="1" fill="#ffffff" />
+          <circle cx="10" cy="-35" r="1" fill="#ffffff" />
+          <circle cx="-17" cy="-28" r="3.5" fill="#fda4af" opacity="0.8" />
+          <circle cx="17" cy="-28" r="3.5" fill="#fda4af" opacity="0.8" />
+          <path d="M -5 -29 Q 0 -23 5 -29" fill="none" stroke="#1e293b" strokeWidth="2.2" strokeLinecap="round" />
+        </g>
+      </g>
+
+      {/* Cute little dinosaur on the left */}
+      <g transform="translate(18 96) scale(0.74)">
+        <path d="M 32 24 L 22 14 L 36 16 Z" fill="#fb923c" />
+        <path d="M 24 42 L 12 36 L 26 32 Z" fill="#fb923c" />
+        <path d="M 20 62 L 7 60 L 20 52 Z" fill="#fb923c" />
+        <path d="M 24 88 Q 2 92 4 72 Q 16 76 30 74 Z" fill="url(#pokerDinoGreen)" />
+        <ellipse cx="52" cy="84" rx="30" ry="26" fill="url(#pokerDinoGreen)" />
+        <ellipse cx="60" cy="88" rx="17" ry="18" fill="#dcfce7" />
+        <rect x="34" y="98" width="14" height="18" rx="7" fill="#15803d" />
+        <rect x="56" y="98" width="14" height="18" rx="7" fill="#15803d" />
+        <circle cx="58" cy="40" r="26" fill="url(#pokerDinoGreen)" />
+        <ellipse cx="76" cy="44" rx="16" ry="13" fill="#86efac" />
+        <circle cx="64" cy="34" r="4.5" fill="#ffffff" />
+        <circle cx="65" cy="34" r="2.6" fill="#1e293b" />
+        <circle cx="66" cy="33" r="1" fill="#ffffff" />
+        <circle cx="56" cy="44" r="4" fill="#fda4af" opacity="0.75" />
+        <path d="M 68 48 Q 76 54 84 47" fill="none" stroke="#14532d" strokeWidth="2.8" strokeLinecap="round" />
+        {/* Little arm holding a tiny card */}
+        <path d="M 74 72 Q 92 66 92 52" fill="none" stroke="#22c55e" strokeWidth="7" strokeLinecap="round" />
+        <g transform="translate(86 18) rotate(10)">
+          <rect width="26" height="36" rx="6" fill="#ffffff" stroke="#f43f5e" strokeWidth="2.5" />
+          <text x="13" y="25" textAnchor="middle" fontSize="18" fontWeight="900" fill="#e11d48">
+            5
+          </text>
+        </g>
+      </g>
+
+      {/* Number stars on the right */}
+      <g transform="translate(268 52) rotate(8)">
+        <polygon
+          points="26,2 33,18 50,19 37,30 41,47 26,38 11,47 15,30 2,19 19,18"
+          fill="#fde047"
+          stroke="#f59e0b"
+          strokeWidth="2.5"
+          strokeLinejoin="round"
+        />
+        <text x="26" y="34" textAnchor="middle" fontSize="20" fontWeight="900" fill="#b45309">
+          3
+        </text>
+      </g>
+      <g transform="translate(300 108) rotate(-10)">
+        <polygon
+          points="22,2 28,15 42,16 31,26 34,40 22,32 10,40 13,26 2,16 16,15"
+          fill="#7dd3fc"
+          stroke="#0284c7"
+          strokeWidth="2.5"
+          strokeLinejoin="round"
+        />
+        <text x="22" y="30" textAnchor="middle" fontSize="17" fontWeight="900" fill="#075985">
+          7
+        </text>
+      </g>
+      <text x="270" y="128" fontSize="26" fontWeight="900" fill="#f97316">
+        +
+      </text>
+      <polygon
+        points="326,44 328,50 334,51 329,55 331,61 326,57 321,61 323,55 318,51 324,50"
+        fill="#fbbf24"
+      />
+    </svg>
+  );
+}
+
 export function GameIllustration({ id }: { id: GameIllustrationId }) {
+  if (id === 'poker-number') {
+    return <PokerNumberIllustration />;
+  }
   if (id === 'dino-truck') {
     return <DinoTruckIllustration />;
   }

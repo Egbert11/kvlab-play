@@ -3,7 +3,7 @@ import { GAMES, UPCOMING_GAME_TEASER } from './games';
 
 describe('games catalog configuration', () => {
   it('contains the core toddler games with exact target URLs', () => {
-    expect(GAMES).toHaveLength(6);
+    expect(GAMES).toHaveLength(7);
 
     const expectedEntries = [
       { id: 'dino-truck-match', url: 'https://dino.kvlab.cn/', badge: '动脑消消乐' },
@@ -12,6 +12,7 @@ describe('games catalog configuration', () => {
       { id: 'block-puzzle', url: 'https://puzzle.kvlab.cn/', badge: '形状拼一拼' },
       { id: 'rainbow-draw', url: 'https://draw.kvlab.cn/', badge: '魔法涂鸦' },
       { id: 'music-tap', url: 'https://music.kvlab.cn/', badge: '节奏启蒙' },
+      { id: 'poker-number-sense', url: 'https://poker.kvlab.cn/', badge: '数感启蒙' },
     ];
 
     for (const expected of expectedEntries) {

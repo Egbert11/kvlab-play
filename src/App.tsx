@@ -124,7 +124,7 @@ export function App() {
         {/* Primary game hero grid */}
         <section
           aria-label="游乐场游戏入口"
-          className="grid w-full grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3 lg:gap-6"
+          className="grid w-full grid-cols-1 gap-5 md:grid-cols-2 md:max-lg:[&>*:last-child:nth-child(odd)]:col-span-2 md:max-lg:[&>*:last-child:nth-child(odd)]:w-[calc(50%-0.625rem)] md:max-lg:[&>*:last-child:nth-child(odd)]:justify-self-center lg:grid-cols-3 lg:gap-6 lg:[&>*:last-child:nth-child(3n+1)]:col-start-2"
         >
           {GAMES.map((game, index) => (
             <GameCard

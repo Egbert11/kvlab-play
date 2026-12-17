@@ -4,9 +4,10 @@ export type GameIllustrationId =
   | 'metro-driver'
   | 'block-puzzle'
   | 'rainbow-draw'
-  | 'music-tap';
+  | 'music-tap'
+  | 'poker-number';
 
-export type GameThemeId = 'amber' | 'sky' | 'emerald' | 'violet' | 'rose' | 'cyan';
+export type GameThemeId = 'amber' | 'sky' | 'emerald' | 'violet' | 'rose' | 'cyan' | 'lime';
 
 export interface GameConfig {
   id: string;
@@ -101,10 +102,23 @@ export const GAMES: readonly GameConfig[] = [
     theme: 'cyan',
     accentTags: ['彩虹木琴', '架子鼓', '星星跟弹'],
   },
+  {
+    id: 'poker-number-sense',
+    title: '扑克牌数感乐园',
+    subtitle: '13种双人扑克小游戏',
+    description: '和电脑小伙伴比大小、排火车、凑十加减法，边玩扑克边学数学！',
+    badge: '数感启蒙',
+    badgeIcon: '🃏',
+    ctaLabel: '开始玩！',
+    url: 'https://poker.kvlab.cn/',
+    illustration: 'poker-number',
+    theme: 'lime',
+    accentTags: ['比大小', '排火车', '凑十加减'],
+  },
 ] as const;
 
 export const UPCOMING_GAME_TEASER = {
   title: '更多惊喜小游戏正在路上…',
-  subtitle: '6 大主题乐园已全部开放，更多新奇玩法正在悄悄准备中',
+  subtitle: '7 大主题乐园已全部开放，更多新奇玩法正在悄悄准备中',
   badge: '持续上新',
 } as const;
