@@ -13,6 +13,7 @@
 - **彩色画板 · 宝宝魔法涂鸦** — `https://draw.kvlab.cn/`
 - **音乐敲敲乐 · 宝宝小小演奏家** — `https://music.kvlab.cn/`
 - **扑克牌数感乐园 · 13种双人扑克小游戏** — `https://poker.kvlab.cn/`
+- **小小站长 · 城市地铁公交探索** — `https://station.kvlab.cn/`
 
 如需新增更多游戏，只需编辑 `src/data/games.ts` 与 `src/components/GameIllustrations.tsx`。
 

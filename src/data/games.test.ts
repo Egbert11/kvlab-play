@@ -3,7 +3,7 @@ import { GAMES, UPCOMING_GAME_TEASER, resolveGameUrl } from './games';
 
 describe('games catalog configuration', () => {
   it('contains the core toddler games with exact target URLs', () => {
-    expect(GAMES).toHaveLength(7);
+    expect(GAMES).toHaveLength(8);
 
     const expectedEntries = [
       { id: 'dino-truck-match', url: 'https://dino.kvlab.cn/', badge: '动脑消消乐' },
@@ -13,6 +13,7 @@ describe('games catalog configuration', () => {
       { id: 'rainbow-draw', url: 'https://draw.kvlab.cn/', badge: '魔法涂鸦' },
       { id: 'music-tap', url: 'https://music.kvlab.cn/', badge: '节奏启蒙' },
       { id: 'poker-number-sense', url: 'https://poker.kvlab.cn/', badge: '数感启蒙' },
+      { id: 'tiny-station', url: 'https://station.kvlab.cn/', badge: '地铁与公交' },
     ];
 
     for (const expected of expectedEntries) {
@@ -36,6 +37,7 @@ describe('games catalog configuration', () => {
     }
 
     expect(UPCOMING_GAME_TEASER.title).toContain('更多惊喜小游戏');
+    expect(UPCOMING_GAME_TEASER.subtitle).toContain('8 大主题乐园');
   });
 
   it('resolves temporary IP port URLs when accessed by IPv4 and keeps HTTPS domains otherwise', () => {

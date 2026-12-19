@@ -5,9 +5,18 @@ export type GameIllustrationId =
   | 'block-puzzle'
   | 'rainbow-draw'
   | 'music-tap'
-  | 'poker-number';
+  | 'poker-number'
+  | 'tiny-station';
 
-export type GameThemeId = 'amber' | 'sky' | 'emerald' | 'violet' | 'rose' | 'cyan' | 'lime';
+export type GameThemeId =
+  | 'amber'
+  | 'sky'
+  | 'emerald'
+  | 'violet'
+  | 'rose'
+  | 'cyan'
+  | 'lime'
+  | 'indigo';
 
 export interface GameConfig {
   id: string;
@@ -123,6 +132,20 @@ export const GAMES: readonly GameConfig[] = [
     theme: 'lime',
     accentTags: ['比大小', '排火车', '凑十加减'],
   },
+  {
+    id: 'tiny-station',
+    title: '小小站长',
+    subtitle: '城市地铁公交探索',
+    description: '漫游 6 大城市地铁与特色公交，开关屏蔽门、听粤普英报站，边坐车边认站名汉字！',
+    badge: '地铁与公交',
+    badgeIcon: '🚉',
+    ctaLabel: '开始玩！',
+    url: 'https://station.kvlab.cn/',
+    ipPort: 18088,
+    illustration: 'tiny-station',
+    theme: 'indigo',
+    accentTags: ['6城线路', '多语报站', '站名认字'],
+  },
 ] as const;
 
 const IPV4_HOSTNAME_RE = /^\d{1,3}(?:\.\d{1,3}){3}$/;
@@ -149,6 +172,6 @@ export function resolveGameUrl(
 
 export const UPCOMING_GAME_TEASER = {
   title: '更多惊喜小游戏正在路上…',
-  subtitle: '7 大主题乐园已全部开放，更多新奇玩法正在悄悄准备中',
+  subtitle: '8 大主题乐园已全部开放，更多新奇玩法正在悄悄准备中',
   badge: '持续上新',
 } as const;

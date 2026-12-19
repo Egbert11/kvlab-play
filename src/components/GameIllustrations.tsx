@@ -789,7 +789,130 @@ export function PokerNumberIllustration() {
   );
 }
 
+export function TinyStationIllustration() {
+  return (
+    <svg
+      viewBox="0 0 360 210"
+      className="h-full w-full select-none"
+      role="img"
+      aria-label="小小站长城市地铁公交探索插画"
+    >
+      <defs>
+        <linearGradient id="stationSceneSky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="#e0e7ff" />
+          <stop offset="55%" stopColor="#eff6ff" />
+          <stop offset="100%" stopColor="#fef3c7" />
+        </linearGradient>
+        <linearGradient id="busRedBody" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="#fb7185" />
+          <stop offset="100%" stopColor="#e11d48" />
+        </linearGradient>
+        <linearGradient id="trainBlueBody" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stopColor="#6366f1" />
+          <stop offset="100%" stopColor="#0284c7" />
+        </linearGradient>
+      </defs>
+
+      <rect width="360" height="210" rx="26" fill="url(#stationSceneSky)" />
+
+      {/* Overhead LED Route Map Signboard */}
+      <g transform="translate(36 16)">
+        <rect x="34" y="-6" width="6" height="14" rx="2" fill="#64748b" />
+        <rect x="248" y="-6" width="6" height="14" rx="2" fill="#64748b" />
+        <rect width="288" height="36" rx="12" fill="#1e293b" stroke="#6366f1" strokeWidth="2.5" />
+        {/* Colorful transit route line & station stops */}
+        <line x1="26" y1="18" x2="196" y2="18" stroke="#38bdf8" strokeWidth="4" strokeLinecap="round" />
+        <circle cx="34" cy="18" r="5.5" fill="#ffffff" stroke="#f43f5e" strokeWidth="2.5" />
+        <circle cx="86" cy="18" r="5.5" fill="#ffffff" stroke="#fbbf24" strokeWidth="2.5" />
+        <circle cx="138" cy="18" r="6.5" fill="#fde047" stroke="#22c55e" strokeWidth="2.5" />
+        <circle cx="188" cy="18" r="5.5" fill="#ffffff" stroke="#a855f7" strokeWidth="2.5" />
+        {/* Next station pill */}
+        <rect x="212" y="7" width="62" height="22" rx="8" fill="#4f46e5" />
+        <text x="243" y="22" textAnchor="middle" fontSize="12" fontWeight="900" fill="#fef08a">
+          下一站
+        </text>
+      </g>
+
+      {/* Road & station platform */}
+      <rect x="0" y="154" width="360" height="56" fill="#cbd5e1" />
+      <rect x="0" y="150" width="360" height="8" fill="#facc15" />
+      <line
+        x1="16"
+        y1="184"
+        x2="344"
+        y2="184"
+        stroke="#ffffff"
+        strokeWidth="3"
+        strokeDasharray="14 10"
+        strokeLinecap="round"
+      />
+
+      {/* Cute Double-Decker City Bus on the left */}
+      <g transform="translate(22 68)">
+        <rect x="0" y="6" width="122" height="78" rx="14" fill="url(#busRedBody)" stroke="#be123c" strokeWidth="2.5" />
+        {/* Yellow middle stripe */}
+        <rect x="2" y="44" width="118" height="7" fill="#fde047" />
+        {/* Upper deck windows */}
+        <rect x="12" y="14" width="24" height="18" rx="5" fill="#e0f2fe" stroke="#fda4af" strokeWidth="1.5" />
+        <rect x="42" y="14" width="24" height="18" rx="5" fill="#e0f2fe" stroke="#fda4af" strokeWidth="1.5" />
+        <rect x="72" y="14" width="38" height="20" rx="6" fill="#e0f2fe" stroke="#38bdf8" strokeWidth="1.8" />
+        {/* Lower deck door & front smiling windshield */}
+        <rect x="14" y="54" width="22" height="28" rx="4" fill="#ffe4e6" stroke="#be123c" strokeWidth="1.5" />
+        <rect x="44" y="55" width="24" height="16" rx="5" fill="#e0f2fe" />
+        <rect x="76" y="54" width="34" height="18" rx="6" fill="#e0f2fe" stroke="#38bdf8" strokeWidth="1.8" />
+        {/* Cute bus face */}
+        <circle cx="88" cy="62" r="2.6" fill="#1e293b" />
+        <circle cx="100" cy="62" r="2.6" fill="#1e293b" />
+        <path d="M 90 67 Q 94 70 98 67" fill="none" stroke="#1e293b" strokeWidth="1.8" strokeLinecap="round" />
+        {/* Headlight & Wheels */}
+        <circle cx="116" cy="74" r="4" fill="#fde047" />
+        <circle cx="30" cy="86" r="12" fill="#1e293b" />
+        <circle cx="30" cy="86" r="5.5" fill="#cbd5e1" />
+        <circle cx="92" cy="86" r="12" fill="#1e293b" />
+        <circle cx="92" cy="86" r="5.5" fill="#cbd5e1" />
+      </g>
+
+      {/* Center Chinese Character Flashcard Badge ("站") */}
+      <g transform="translate(152 62) rotate(-5)">
+        <rect width="54" height="58" rx="14" fill="#ffffff" stroke="#6366f1" strokeWidth="3.5" />
+        <text x="27" y="40" textAnchor="middle" fontSize="30" fontWeight="900" fill="#4338ca">
+          站
+        </text>
+      </g>
+
+      {/* Cute Metro Train with Platform Screen Door frame on the right */}
+      <g transform="translate(212 76)">
+        <path
+          d="M 10 12 L 118 12 Q 130 12 130 26 L 130 76 L 4 76 Q -2 54 10 12 Z"
+          fill="#ffffff"
+          stroke="#4f46e5"
+          strokeWidth="2.5"
+        />
+        <rect x="6" y="46" width="122" height="14" fill="url(#trainBlueBody)" />
+        <rect x="6" y="42" width="122" height="4" fill="#fbbf24" />
+        {/* Front cab window with smiling face */}
+        <path d="M 14 20 L 54 20 L 54 40 L 10 40 Z" fill="#e0f2fe" stroke="#0284c7" strokeWidth="2" />
+        <circle cx="26" cy="29" r="2.8" fill="#1e293b" />
+        <circle cx="40" cy="29" r="2.8" fill="#1e293b" />
+        <path d="M 29 34 Q 33 38 37 34" fill="none" stroke="#1e293b" strokeWidth="2" strokeLinecap="round" />
+        {/* Sliding doors */}
+        <rect x="64" y="20" width="24" height="50" rx="4" fill="#dbeafe" stroke="#6366f1" strokeWidth="1.8" />
+        <line x1="76" y1="20" x2="76" y2="70" stroke="#6366f1" strokeWidth="1.5" />
+        <rect x="96" y="20" width="24" height="18" rx="4" fill="#e0f2fe" stroke="#38bdf8" strokeWidth="1.5" />
+        {/* Wheels */}
+        <circle cx="32" cy="78" r="8" fill="#334155" />
+        <circle cx="32" cy="78" r="3.5" fill="#cbd5e1" />
+        <circle cx="102" cy="78" r="8" fill="#334155" />
+        <circle cx="102" cy="78" r="3.5" fill="#cbd5e1" />
+      </g>
+    </svg>
+  );
+}
+
 export function GameIllustration({ id }: { id: GameIllustrationId }) {
+  if (id === 'tiny-station') {
+    return <TinyStationIllustration />;
+  }
   if (id === 'poker-number') {
     return <PokerNumberIllustration />;
   }

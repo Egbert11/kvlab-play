@@ -60,6 +60,13 @@ const THEME_STYLES: Record<GameThemeId, ThemeTokens> = {
     cta: 'bg-gradient-to-r from-lime-500 via-green-500 to-emerald-500 border-b-4 border-green-700 text-white shadow-lime-200 group-hover:brightness-105',
     ring: 'focus-visible:ring-lime-400',
   },
+  indigo: {
+    card: 'border-indigo-300 border-b-indigo-400 bg-gradient-to-b from-indigo-50/95 via-white/95 to-blue-50/95 hover:border-indigo-400',
+    badge: 'bg-gradient-to-r from-indigo-500 to-blue-500 text-white shadow-indigo-200',
+    tag: 'bg-indigo-100/90 text-indigo-800 border border-indigo-200',
+    cta: 'bg-gradient-to-r from-indigo-500 via-blue-500 to-sky-500 border-b-4 border-indigo-700 text-white shadow-indigo-200 group-hover:brightness-105',
+    ring: 'focus-visible:ring-indigo-400',
+  },
 };
 
 interface GameCardProps {
