@@ -18,6 +18,7 @@ export interface GameConfig {
   badgeIcon: string;
   ctaLabel: string;
   url: string;
+  ipPort: number;
   illustration: GameIllustrationId;
   theme: GameThemeId;
   accentTags: string[];
@@ -33,6 +34,7 @@ export const GAMES: readonly GameConfig[] = [
     badgeIcon: '🦕',
     ctaLabel: '开始玩！',
     url: 'https://dino.kvlab.cn/',
+    ipPort: 18081,
     illustration: 'dino-truck',
     theme: 'amber',
     accentTags: ['小恐龙', '大卡车', '超解压'],
@@ -46,6 +48,7 @@ export const GAMES: readonly GameConfig[] = [
     badgeIcon: '📚',
     ctaLabel: '开始玩！',
     url: 'https://boo.kvlab.cn/',
+    ipPort: 18082,
     illustration: 'flip-boo',
     theme: 'sky',
     accentTags: ['ABC', '萌动物', '双语发音'],
@@ -59,6 +62,7 @@ export const GAMES: readonly GameConfig[] = [
     badgeIcon: '🚇',
     ctaLabel: '开始玩！',
     url: 'https://metro.kvlab.cn/',
+    ipPort: 18083,
     illustration: 'metro-driver',
     theme: 'emerald',
     accentTags: ['35条线路', '粤普英报站', '3D 驾驶'],
@@ -72,6 +76,7 @@ export const GAMES: readonly GameConfig[] = [
     badgeIcon: '🧩',
     ctaLabel: '开始玩！',
     url: 'https://puzzle.kvlab.cn/',
+    ipPort: 18084,
     illustration: 'block-puzzle',
     theme: 'violet',
     accentTags: ['8大主题拼图', '自由搭积木', '语音读形状'],
@@ -85,6 +90,7 @@ export const GAMES: readonly GameConfig[] = [
     badgeIcon: '🎨',
     ctaLabel: '开始玩！',
     url: 'https://draw.kvlab.cn/',
+    ipPort: 18085,
     illustration: 'rainbow-draw',
     theme: 'rose',
     accentTags: ['彩虹画笔', '趣味印章', '线稿填色'],
@@ -98,6 +104,7 @@ export const GAMES: readonly GameConfig[] = [
     badgeIcon: '🎵',
     ctaLabel: '开始玩！',
     url: 'https://music.kvlab.cn/',
+    ipPort: 18086,
     illustration: 'music-tap',
     theme: 'cyan',
     accentTags: ['彩虹木琴', '架子鼓', '星星跟弹'],
@@ -111,11 +118,34 @@ export const GAMES: readonly GameConfig[] = [
     badgeIcon: '🃏',
     ctaLabel: '开始玩！',
     url: 'https://poker.kvlab.cn/',
+    ipPort: 18087,
     illustration: 'poker-number',
     theme: 'lime',
     accentTags: ['比大小', '排火车', '凑十加减'],
   },
 ] as const;
+
+const IPV4_HOSTNAME_RE = /^\d{1,3}(?:\.\d{1,3}){3}$/;
+
+/**
+ * Resolve the target URL for a game card.
+ * When the portal is opened directly by IP (e.g. during domain ICP filing),
+ * route to the same IP on the game's temporary port instead of the paused domain.
+ */
+export function resolveGameUrl(
+  game: GameConfig,
+  locationLike: Pick<Location, 'protocol' | 'hostname'> | undefined = typeof window !== 'undefined'
+    ? window.location
+    : undefined,
+): string {
+  if (!locationLike) return game.url;
+  const { hostname, protocol } = locationLike;
+  if (IPV4_HOSTNAME_RE.test(hostname)) {
+    const safeProtocol = protocol === 'https:' ? 'https:' : 'http:';
+    return `${safeProtocol}//${hostname}:${game.ipPort}/`;
+  }
+  return game.url;
+}
 
 export const UPCOMING_GAME_TEASER = {
   title: '更多惊喜小游戏正在路上…',

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { GAMES, UPCOMING_GAME_TEASER } from './games';
+import { GAMES, UPCOMING_GAME_TEASER, resolveGameUrl } from './games';
 
 describe('games catalog configuration', () => {
   it('contains the core toddler games with exact target URLs', () => {
@@ -36,5 +36,16 @@ describe('games catalog configuration', () => {
     }
 
     expect(UPCOMING_GAME_TEASER.title).toContain('更多惊喜小游戏');
+  });
+
+  it('resolves temporary IP port URLs when accessed by IPv4 and keeps HTTPS domains otherwise', () => {
+    const first = GAMES[0];
+    expect(resolveGameUrl(first, { protocol: 'http:', hostname: '42.194.247.159' })).toBe(
+      `http://42.194.247.159:${first.ipPort}/`,
+    );
+    expect(resolveGameUrl(first, { protocol: 'https:', hostname: 'game.kvlab.cn' })).toBe(
+      first.url,
+    );
+    expect(resolveGameUrl(first, { protocol: 'http:', hostname: 'localhost' })).toBe(first.url);
   });
 });
