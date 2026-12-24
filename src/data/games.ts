@@ -132,7 +132,7 @@ export const GAMES: readonly GameConfig[] = [
     badge: '地铁与公交',
     badgeIcon: '🚉',
     ctaLabel: '开始玩！',
-    url: 'https://station.kvlab.cn/',
+    url: 'https://bus.kvlab.cn/',
     illustration: 'tiny-station',
     theme: 'indigo',
     accentTags: ['6城线路', '多语报站', '站名认字'],

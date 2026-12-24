@@ -13,7 +13,7 @@ describe('games catalog configuration', () => {
       { id: 'rainbow-draw', url: 'https://draw.kvlab.cn/', badge: '魔法涂鸦' },
       { id: 'music-tap', url: 'https://music.kvlab.cn/', badge: '节奏启蒙' },
       { id: 'poker-number-sense', url: 'https://poker.kvlab.cn/', badge: '数感启蒙' },
-      { id: 'tiny-station', url: 'https://station.kvlab.cn/', badge: '地铁与公交' },
+      { id: 'tiny-station', url: 'https://bus.kvlab.cn/', badge: '地铁与公交' },
     ];
 
     for (const expected of expectedEntries) {
