@@ -28,6 +28,11 @@ describe('App playground portal', () => {
 
     expect(screen.getAllByText('开始玩！')).toHaveLength(GAMES.length);
     expect(screen.getByText(/更多惊喜小游戏正在路上/)).toBeInTheDocument();
+
+    const icpLink = screen.getByRole('link', { name: '粤ICP备2026214555号' });
+    expect(icpLink).toHaveAttribute('href', 'https://beian.miit.gov.cn/');
+    expect(icpLink).toHaveAttribute('target', '_blank');
+    expect(icpLink).toHaveAttribute('rel', 'noopener noreferrer');
   });
 
   it('toggles sound mute state and invokes audio helper safely', () => {

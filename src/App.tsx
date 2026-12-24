@@ -166,50 +166,63 @@ export function App() {
         </section>
       </main>
 
-      {/* Minimal footer with footprint easter egg & open-tab mode toggle */}
-      <footer className="relative z-20 mx-auto flex w-full max-w-6xl flex-wrap items-center justify-between gap-3 pt-2">
-        <button
-          type="button"
-          onClick={handleFootprintTap}
-          aria-label="点一点草地上的小恐龙脚印"
-          className="inline-flex min-h-[40px] cursor-pointer items-center gap-1.5 rounded-full border border-white/80 bg-white/75 px-3.5 py-1.5 text-xs font-extrabold text-emerald-800 shadow-xs backdrop-blur-xs transition-transform hover:scale-105 active:scale-95"
-        >
-          <Footprints className="h-4 w-4 text-emerald-600" aria-hidden="true" />
-          <span>
-            {footprintHopCount > 0 ? `小恐龙踩了 ${footprintHopCount} 个脚印！` : '草地小脚印'}
-          </span>
-        </button>
+      {/* Minimal footer with footprint easter egg, open-tab mode toggle & ICP filing */}
+      <footer className="relative z-20 mx-auto flex w-full max-w-6xl flex-col gap-2.5 pt-2">
+        <div className="flex w-full flex-wrap items-center justify-between gap-3">
+          <button
+            type="button"
+            onClick={handleFootprintTap}
+            aria-label="点一点草地上的小恐龙脚印"
+            className="inline-flex min-h-[40px] cursor-pointer items-center gap-1.5 rounded-full border border-white/80 bg-white/75 px-3.5 py-1.5 text-xs font-extrabold text-emerald-800 shadow-xs backdrop-blur-xs transition-transform hover:scale-105 active:scale-95"
+          >
+            <Footprints className="h-4 w-4 text-emerald-600" aria-hidden="true" />
+            <span>
+              {footprintHopCount > 0 ? `小恐龙踩了 ${footprintHopCount} 个脚印！` : '草地小脚印'}
+            </span>
+          </button>
 
-        <div
-          role="group"
-          aria-label="打开方式切换"
-          className="inline-flex items-center rounded-full border border-white/85 bg-white/80 p-1 shadow-xs backdrop-blur-xs"
-        >
-          <button
-            type="button"
-            onClick={() => handleToggleOpenMode(false)}
-            aria-pressed={!openInNewTab}
-            className={`min-h-[34px] cursor-pointer rounded-full px-3 py-1 text-xs font-extrabold transition-colors ${
-              !openInNewTab
-                ? 'bg-sky-500 text-white shadow-xs'
-                : 'text-slate-600 hover:text-slate-800'
-            }`}
+          <div
+            role="group"
+            aria-label="打开方式切换"
+            className="inline-flex items-center rounded-full border border-white/85 bg-white/80 p-1 shadow-xs backdrop-blur-xs"
           >
-            当前页进入
-          </button>
-          <button
-            type="button"
-            onClick={() => handleToggleOpenMode(true)}
-            aria-pressed={openInNewTab}
-            className={`inline-flex min-h-[34px] cursor-pointer items-center gap-1 rounded-full px-3 py-1 text-xs font-extrabold transition-colors ${
-              openInNewTab
-                ? 'bg-sky-500 text-white shadow-xs'
-                : 'text-slate-600 hover:text-slate-800'
-            }`}
+            <button
+              type="button"
+              onClick={() => handleToggleOpenMode(false)}
+              aria-pressed={!openInNewTab}
+              className={`min-h-[34px] cursor-pointer rounded-full px-3 py-1 text-xs font-extrabold transition-colors ${
+                !openInNewTab
+                  ? 'bg-sky-500 text-white shadow-xs'
+                  : 'text-slate-600 hover:text-slate-800'
+              }`}
+            >
+              当前页进入
+            </button>
+            <button
+              type="button"
+              onClick={() => handleToggleOpenMode(true)}
+              aria-pressed={openInNewTab}
+              className={`inline-flex min-h-[34px] cursor-pointer items-center gap-1 rounded-full px-3 py-1 text-xs font-extrabold transition-colors ${
+                openInNewTab
+                  ? 'bg-sky-500 text-white shadow-xs'
+                  : 'text-slate-600 hover:text-slate-800'
+              }`}
+            >
+              <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+              <span>新标签打开</span>
+            </button>
+          </div>
+        </div>
+
+        <div className="flex justify-center pb-0.5">
+          <a
+            href="https://beian.miit.gov.cn/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="rounded-full bg-white/60 px-3 py-0.5 text-[11px] font-medium text-emerald-950/65 backdrop-blur-xs transition-colors hover:bg-white/80 hover:text-emerald-950/90"
           >
-            <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>新标签打开</span>
-          </button>
+            粤ICP备2026214555号
+          </a>
         </div>
       </footer>
     </div>

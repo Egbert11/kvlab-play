@@ -1,5 +1,5 @@
 import { Play, Sparkles } from 'lucide-react';
-import { resolveGameUrl, type GameConfig, type GameThemeId } from '../data/games';
+import type { GameConfig, GameThemeId } from '../data/games';
 import { GameIllustration } from './GameIllustrations';
 
 interface ThemeTokens {
@@ -78,11 +78,10 @@ interface GameCardProps {
 
 export function GameCard({ game, index, openInNewTab, onLaunch }: GameCardProps) {
   const styles = THEME_STYLES[game.theme];
-  const targetUrl = resolveGameUrl(game);
 
   return (
     <a
-      href={targetUrl}
+      href={game.url}
       target={openInNewTab ? '_blank' : '_self'}
       rel={openInNewTab ? 'noopener noreferrer' : undefined}
       onClick={() => onLaunch(game)}
